@@ -16,6 +16,9 @@
       "supportsTablet": true
     },
     "android": {
+      "package": "com.mmabonusapp",         
+      "developmentClient": true,              
+      "googleServicesFile": "./google-services.json",   
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
@@ -24,6 +27,11 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "cf614561-db19-4606-a64d-181a1d60dca7"
+      }
     }
   }
 }

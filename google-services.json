@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550045138683",
+    "project_id": "mmabonus-3d9f9",
+    "storage_bucket": "mmabonus-3d9f9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550045138683:android:cdf239c51dc08a5d0b3a5e",
+        "android_client_info": {
+          "package_name": "com.mmabonusapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiUVKwQd-lgBx3-BEbRb9CiDyiX6o5ZkU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
